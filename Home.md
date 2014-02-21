@@ -1,0 +1,1 @@
+Welcome to the Hokkaidopm_Casual wiki!
