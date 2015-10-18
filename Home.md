@@ -12,9 +12,9 @@
   `$ cd hokkaidopm-casual`  
   `$ ls`  
   `README.md`  
-  `$ git checkout gh-pages origin/gh-pages`  
-  `$ ls`  
-  `gomical		images		javascripts	stylesheets`  
+  `$ git checkout gh-pages`  
+  `$ ls`
+  `gomical		images		javascripts	stylesheets`
   `gomical_html	index.html	params.json`
 
   ファイルを追加して`git add`とか、  
