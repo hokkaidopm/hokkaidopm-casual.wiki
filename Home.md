@@ -12,7 +12,7 @@
   `$ cd hokkaidopm-casual`  
   `$ ls`  
   `README.md`  
-  `$ git checkout -b gh-pages origin/gh-pages`  
+  `$ git checkout gh-pages origin/gh-pages`  
   `$ ls`  
   `gomical		images		javascripts	stylesheets`  
   `gomical_html	index.html	params.json`
@@ -26,6 +26,9 @@
 
   * `git clone リポジトリのURL [clone先フォルダ]`  
    [clone先フォルダ]を指定すると、任意のフォルダにcloneされる
+
+  * `git checkout ブランチ名`  
+   そのブランチに切り替える
 
   * `git checkout -b ブランチ名`  
    ブランチ作成後に、そのブランチに切り替える
